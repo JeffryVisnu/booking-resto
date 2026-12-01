@@ -26,8 +26,8 @@ Dibuat untuk Tugas Besar mata kuliah **Implementasi dan Perancangan Perangkat Lu
 ## 🚀 Menjalankan Secara Lokal
 
 ```bash
-git clone https://github.com/JeffryVisnu/booking-resto.git
-cd booking-resto
+git clone https://github.com/JeffryVisnu/gusteau-restaurant-reservation.git
+cd gusteau-restaurant-reservation
 
 composer install
 npm install
